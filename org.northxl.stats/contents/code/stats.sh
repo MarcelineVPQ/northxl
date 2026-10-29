@@ -77,7 +77,7 @@ printf 'uptime_s|%d\n' "$(awk '{print int($1)}' /proc/uptime)"
 # In-game FPS via MangoHud continuous logging (if configured). The widget reads
 # the newest *.csv in this folder and takes the last data row's fps column, but
 # only if the file was touched in the last few seconds (i.e. a game is running).
-FPSDIR="/home/nhukette/.local/share/north-xl-stats/fps"
+FPSDIR="$HOME/.local/share/north-xl-stats/fps"
 fps=""
 newest="$(ls -t "$FPSDIR"/*.csv 2>/dev/null | head -1)"
 if [ -n "$newest" ] && [ $(( $(date +%s) - $(stat -c %Y "$newest" 2>/dev/null || echo 0) )) -le 5 ]; then
