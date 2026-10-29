@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.northxl.stats",
+        "Name": "North XL Stats",
+        "Description": "System stats panel for the North XL 450x1920 LCD",
+        "Category": "System Information",
+        "EnabledByDefault": true,
+        "Icon": "utilities-system-monitor",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.6"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
