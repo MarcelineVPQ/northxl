@@ -1,6 +1,6 @@
 # NorthXL
 
-Marcy's KDE Plasma desktop widget (`org.northxl.stats`): now playing, CPU (load, temperatures, per-core grid), GPU
+Marcy's KDE Plasma widget for the North XL 450×1920 stats LCD (`org.northxl.stats`, v0.6): now playing, CPU (load, temperatures, per-core grid), GPU
 (usage, graphics memory, temperature, fan, clock, power), power draw, memory. QML (`contents/ui/`) with a shell
 helper for the readings (`contents/code/stats.sh`).
 
