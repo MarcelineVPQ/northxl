@@ -56,7 +56,8 @@ if command -v nvidia-smi >/dev/null 2>&1; then
     printf 'gpu_pct|%s\n'   "$(echo "${gu:-0}"  | tr -dc '0-9')"
     printf 'vram_used|%d\n' "$(( $(echo "${mu:-0}" | tr -dc '0-9') * 1048576 ))"
     printf 'vram_total|%d\n' "$(( $(echo "${mt:-0}" | tr -dc '0-9') * 1048576 ))"
-    printf 'gpu_temp|%s\n'  "$(echo "${gt:-0}"  | tr -dc '0-9')"
+    # Newer drivers give decimals (47.31); without the point it read 4731.
+    printf 'gpu_temp|%.0f\n' "$(echo "${gt:-0}" | tr -dc '0-9.')"
     printf 'gpu_fan|%s\n'   "$(echo "${gf:-0}"  | tr -dc '0-9')"
     printf 'gpu_clock|%s\n' "$(echo "${gc:-0}"  | tr -dc '0-9')"
     printf 'gpu_power|%.0f\n' "$(echo "${gp:-0}" | tr -dc '0-9.')"
